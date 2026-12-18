@@ -20,7 +20,7 @@ const navLinks = [
 ] as const;
 
 // Etiquetas extra (las que no están en las habilidades principales)
-const topNames = new Set(['PHP', 'Laravel', 'MySQL', 'JavaScript', 'React.js', 'PostgreSQL', 'Git', 'Claude', 'Claude Code', 'Docker', 'Next.js', 'Linux', 'Nginx', 'AWS']);
+const topNames = new Set(['PHP', 'Laravel', 'MySQL', 'JavaScript', 'TypeScript', 'React.js', 'Node.js', 'NestJS', 'PostgreSQL', 'Git', 'Claude', 'Claude Code', 'Docker', 'Next.js', 'Linux', 'Nginx', 'AWS']);
 const moreSkills = [...new Set(skills.flatMap((g) => g.items.map(label)))].filter((s) => !topNames.has(s));
 
 const levelStyle = {
@@ -131,9 +131,10 @@ const card = 'rounded-2xl border border-stone-200/80 bg-white shadow-[0_1px_2px_
           </div>
           <pre class="p-5 font-mono text-[13px] leading-6 text-stone-700"><span class="text-violet-600">const</span> <span class="text-sky-600">angel</span> = {"{"}
   role: <span class="text-emerald-600">'Full Stack Dev'</span>,
-  backend: [<span class="text-emerald-600">'PHP'</span>, <span class="text-emerald-600">'Laravel'</span>],
-  frontend: [<span class="text-emerald-600">'React'</span>, <span class="text-emerald-600">'Next.js'</span>],
-  db: [<span class="text-emerald-600">'MySQL'</span>, <span class="text-emerald-600">'PostgreSQL'</span>],
+  backend: [<span class="text-emerald-600">'Node.js'</span>, <span class="text-emerald-600">'NestJS'</span>, <span class="text-emerald-600">'Laravel'</span>],
+  frontend: [<span class="text-emerald-600">'React'</span>, <span class="text-emerald-600">'TypeScript'</span>],
+  db: [<span class="text-emerald-600">'PostgreSQL'</span>, <span class="text-emerald-600">'MySQL'</span>],
+  focus: <span class="text-emerald-600">'AI in real apps'</span>,
   years: <span class="text-amber-600">7</span>,
   openToWork: <span class="text-violet-600">true</span>,
 {"}"};</pre>
@@ -269,6 +270,12 @@ const card = 'rounded-2xl border border-stone-200/80 bg-white shadow-[0_1px_2px_
                 <li class="flex gap-2"><span class="text-sky-500">→</span><span>{pt}</span></li>
               ))}
             </ul>
+            <p class="mt-4 text-xs font-semibold tracking-wider text-stone-500 uppercase">{c.experience.tools}</p>
+            <ul class="mt-2 flex flex-wrap gap-1.5">
+              {e.tools.map((tool) => (
+                <li class="rounded-full bg-sky-50 px-2.5 py-0.5 font-mono text-xs text-sky-700">{tool}</li>
+              ))}
+            </ul>
           </li>
         ))}
       </ol>
@@ -292,6 +299,10 @@ const card = 'rounded-2xl border border-stone-200/80 bg-white shadow-[0_1px_2px_
       <h2 class={sectionTitle}>{c.about.title}</h2>
       <div class="mt-8 max-w-3xl space-y-4 text-lg leading-relaxed text-stone-600">
         {c.about.body.map((p) => <p>{p}</p>)}
+      </div>
+      <div class={`${card} mt-8 max-w-3xl border-l-4 border-l-sky-500 p-6`}>
+        <h3 class="font-display text-lg font-bold text-stone-900">{c.about.interestsTitle}</h3>
+        <p class="mt-2 leading-relaxed text-stone-600">{c.about.interests}</p>
       </div>
     </section>
 

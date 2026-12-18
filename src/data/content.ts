@@ -17,17 +17,20 @@ export const profile = {
 // level: 'expert' | 'advanced' | 'intermediate'
 export const topSkills = [
   { name: 'PHP', years: 7, level: 'expert', pct: 95 },
-  { name: 'Laravel', years: 4, level: 'expert', pct: 90 },
+  { name: 'Laravel', years: 7, level: 'expert', pct: 92 },
+  { name: 'JavaScript', years: 7, level: 'expert', pct: 90 },
+  { name: 'React.js', years: 7, level: 'advanced', pct: 85 },
   { name: 'MySQL', years: 7, level: 'expert', pct: 90 },
-  { name: 'JavaScript', years: 7, level: 'advanced', pct: 88 },
-  { name: 'React.js', years: 4, level: 'advanced', pct: 82 },
-  { name: 'PostgreSQL', years: 4, level: 'advanced', pct: 82 },
-  { name: 'Git', years: 7, level: 'advanced', pct: 85 },
+  { name: 'PostgreSQL', years: 4, level: 'advanced', pct: 85 },
+  { name: 'TypeScript', years: 2, level: 'advanced', pct: 78 },
+  { name: 'Node.js', years: 2, level: 'advanced', pct: 75 },
+  { name: 'NestJS', years: 2, level: 'intermediate', pct: 70 },
+  { name: 'Docker', years: 2, level: 'advanced', pct: 72 },
+  { name: 'Linux / Nginx', years: 3, level: 'intermediate', pct: 68 },
+  { name: 'AWS', years: 3, level: 'intermediate', pct: 60 },
+  { name: 'Git', years: 7, level: 'advanced', pct: 88 },
   { name: 'Claude / IA', years: 2, level: 'advanced', pct: 80 },
-  { name: 'Docker', years: 2, level: 'intermediate', pct: 65 },
   { name: 'Next.js', years: 2, level: 'intermediate', pct: 62 },
-  { name: 'Linux / Nginx', years: 3, level: 'intermediate', pct: 65 },
-  { name: 'AWS', years: 1, level: 'intermediate', pct: 50 },
 ] as const;
 
 export const levelLabel = {
@@ -36,32 +39,41 @@ export const levelLabel = {
 } as const;
 
 export const skills = [
-  { group: { es: 'Backend', en: 'Backend' }, items: ['PHP', 'Laravel', 'Slim', 'REST API', 'MVC', 'OOP'] },
+  {
+    group: { es: 'Backend', en: 'Backend' },
+    items: ['PHP', 'Laravel', 'Node.js', 'NestJS', 'Slim', 'REST API', 'Jobs/Queues', 'Sanctum', 'Web Scraping', 'MVC', 'OOP'],
+  },
   {
     group: { es: 'Frontend', en: 'Frontend' },
-    items: ['JavaScript', 'React.js', 'Next.js', 'Backbone.js', 'HTML5', 'CSS3', 'SASS', 'Material UI', 'Bootstrap'],
+    items: ['JavaScript', 'TypeScript', 'React.js', 'Next.js', 'Backbone.js', 'HTML5', 'CSS3', 'SASS', 'Material UI', 'Bootstrap'],
   },
   { group: { es: 'Bases de datos', en: 'Databases' }, items: ['MySQL', 'PostgreSQL', 'Oracle'] },
   {
     group: { es: 'DevOps', en: 'DevOps' },
-    items: ['Docker', 'CI/CD', 'Linux', 'Nginx', 'AWS', 'Git', 'GitHub', 'GitLab'],
+    items: ['Docker', 'CI/CD', 'Linux', 'Nginx', 'AWS', 'Git', 'GitHub', 'GitLab', { es: 'Backups y monitoreo', en: 'Backups & monitoring' }],
   },
   {
     group: { es: 'IA', en: 'AI' },
-    items: ['Claude', 'Claude Code', 'Prompt Engineering', { es: 'Desarrollo asistido por IA', en: 'AI-assisted development' }],
+    items: ['LLMs', 'RAG', 'Claude', 'Claude Code', 'Prompt Engineering', 'OCR', { es: 'Desarrollo asistido por IA', en: 'AI-assisted development' }],
   },
   {
     group: { es: 'Prácticas', en: 'Practices' },
-    items: ['Scrum', 'Clean Code', { es: 'Arquitectura de Software', en: 'Software Architecture' }, { es: 'Seguridad Web', en: 'Web Security' }],
+    items: [
+      'Scrum',
+      'Clean Code',
+      { es: 'Arquitectura de Software', en: 'Software Architecture' },
+      { es: 'Seguridad Web', en: 'Web Security' },
+      { es: 'Pasarelas de pago', en: 'Payment gateways' },
+    ],
   },
 ] as const;
 
 export const t = {
   es: {
     meta: {
-      title: 'Angel Serrano — Desarrollador Full Stack (PHP · Laravel · React)',
+      title: 'Angel Serrano — Desarrollador Full Stack (Node.js · NestJS · Laravel · React)',
       description:
-        'Desarrollador Full Stack con 7 años de experiencia en PHP, Laravel, React y Next.js. Disponible para nuevos proyectos y posiciones remotas.',
+        'Desarrollador Full Stack con 7 años de experiencia en Node.js, NestJS, Laravel, React y TypeScript. Córdoba, Argentina. Disponible para nuevos proyectos y posiciones remotas.',
     },
     nav: { about: 'Sobre mí', projects: 'Proyectos', experience: 'Experiencia', skills: 'Habilidades', contact: 'Contacto' },
     hero: {
@@ -69,7 +81,7 @@ export const t = {
       hello: 'Hola, soy',
       role: 'Desarrollador Full Stack',
       tagline:
-        'Construyo productos web robustos y escalables con PHP (Laravel) y JavaScript (React / Next.js). 7 años llevando sistemas a producción, desde pasarelas de pago hasta procesamiento asíncrono.',
+        'Construyo software que realmente le sirve a quien lo usa, con Node.js, NestJS, Laravel, React y TypeScript. 7 años llevando sistemas a producción: expedientes judiciales, validación de identidad con IA, informes crediticios y pasarelas de pago.',
       cta1: 'Descargar CV',
       cta2: 'Contactar',
       location: 'Córdoba, Argentina · Remoto',
@@ -82,10 +94,13 @@ export const t = {
     about: {
       title: 'Sobre mí',
       body: [
-        'Soy Ingeniero en Informática y desarrollador Full Stack. Me especializo en PHP (Laravel) y JavaScript (React.js / Next.js), con sólido manejo de bases de datos relacionales como MySQL y PostgreSQL.',
-        'Trabajo con buenas prácticas como Clean Code, OOP y metodologías ágiles (Scrum). Uso Docker y pipelines de CI/CD para que cada cambio llegue a producción de forma segura.',
-        'Incorporo herramientas de IA generativa como Claude y Claude Code en mi flujo diario para acelerar el desarrollo, el debugging y la documentación sin resignar calidad.',
+        'Soy Ingeniero en Informática y desarrollador Full Stack desde hace 7 años. Disfruto construir software que realmente le sirva a quien lo usa.',
+        'Antes de escribir código, me gusta entender a fondo qué necesita el cliente, incluso lo que no llegó a decir: defino la arquitectura, anticipo errores y pienso cómo va a crecer el sistema.',
+        'Soy proactivo y resuelvo con eficacia, pero desde la calma, con rutinas claras y metodologías ágiles. Uso Docker, CI/CD y herramientas de IA como Claude y Claude Code para que cada cambio llegue a producción rápido y de forma segura.',
       ],
+      interestsTitle: 'Qué busco',
+      interests:
+        'Quiero sumarme a un equipo con buena comunicación, donde las ideas se compartan y cada persona crezca, tanto de forma individual como grupal. Me interesa seguir creciendo en Node.js, NestJS e integración de IA en aplicaciones reales.',
     },
     projects: {
       title: 'Proyectos destacados',
@@ -95,8 +110,8 @@ export const t = {
       result: 'Resultado',
       items: [
         {
-          name: 'JEX — Sistema de Gestión de Expedientes Judiciales',
-          context: 'Estudio jurídico · Remoto',
+          name: 'JEX — Plataforma de Gestión de Expedientes Judiciales',
+          context: 'JEX · 2025 – Presente',
           images: [
             { src: '/projects/jex-modulos.jpg', alt: 'Panel de módulos de JEX: expedientes, novedades, adjuntos, cuentas judiciales, liquidaciones y más', w: 1800, h: 972 },
             { src: '/projects/jex-login.jpg', alt: 'Pantalla de inicio de sesión de JEX', w: 1800, h: 968 },
@@ -104,81 +119,101 @@ export const t = {
           problem:
             'Los estudios jurídicos gestionaban expedientes y procesos legales de forma manual y dispersa.',
           solution:
-            'Sistema web con módulos de expedientes, novedades, cédulas de notificación, cuentas judiciales, liquidaciones, órdenes de pago y títulos electrónicos. Backend Laravel con Jobs/Queues para procesar expedientes por abogado en segundo plano, frontend React con formularios dinámicos y datatables, y API REST sobre PostgreSQL.',
+            'Desarrollo end-to-end: servicios backend con Node.js, NestJS y Laravel, APIs REST con autenticación y arquitectura modular, y procesamiento asíncrono de expedientes con Jobs/Queues. Frontend con React, TypeScript y Material UI (formularios dinámicos, datatables y estado complejo) sobre PostgreSQL.',
           result:
-            'Desplegado con Docker en Linux/Nginx, con CI/CD que automatiza build, pruebas y despliegue en cada cambio.',
-          stack: ['Laravel', 'React', 'PostgreSQL', 'Docker', 'Nginx', 'CI/CD'],
+            'En producción sobre Linux/Nginx que administro, con monitoreo, backups y pipelines de CI/CD con Docker que automatizan build, testing y despliegues.',
+          stack: ['NestJS', 'Node.js', 'Laravel', 'React', 'TypeScript', 'PostgreSQL', 'Docker', 'CI/CD'],
+        },
+        {
+          name: 'Veridias — Validación de Identidad',
+          context: 'Informar Argentina S.A.',
+          images: [],
+          problem:
+            'Las empresas necesitaban verificar la identidad de personas de forma remota, rápida y confiable, sin procesos manuales.',
+          solution:
+            'Diseñé y desarrollé la app: prueba de vida y OCR de documentos de identidad con AWS, comparación automática de los datos del DNI y notificaciones por email.',
+          result: 'Validación de identidad automatizada de punta a punta, desde la captura del documento hasta la notificación del resultado.',
+          stack: ['AWS', 'OCR', 'PHP', 'React', 'REST API'],
         },
         {
           name: 'Sistema de Cobro de Impuestos Municipales',
-          context: 'Sysprim · Venezuela',
+          context: 'Sysprim · Barquisimeto, Venezuela',
           images: [],
           problem:
             'Los municipios necesitaban recaudar impuestos de forma digital, con pagos en línea a través de los principales bancos del país.',
           solution:
-            'Lideré el desarrollo desde cero con Laravel y React, integrando las pasarelas de pago de Mercantil, Banesco, BDV y BOD.',
+            'Lideré el desarrollo desde cero con Laravel y React, con una arquitectura escalable para múltiples municipios e integración de las pasarelas de pago de Mercantil, Banesco, BDV y BOD.',
           result: 'En uso por más de 6 entes gubernamentales y más de 40.000 usuarios.',
           stack: ['Laravel', 'React', 'MySQL', 'Pasarelas de pago'],
         },
         {
-          name: 'Sistema Crediticio y PRELAFT',
+          name: 'Informes Crediticios y PLA/FT',
           context: 'Informar Argentina S.A.',
           images: [],
           problem:
-            'Las empresas necesitaban informes crediticios confiables y herramientas para detectar y prevenir el lavado de activos y la financiación del terrorismo (PRELAFT).',
+            'Las empresas necesitaban informes crediticios y comerciales confiables, y herramientas para prevenir el lavado de activos y la financiación del terrorismo (PLA/FT).',
           solution:
-            'Desarrollé y optimicé secciones clave de los informes crediticios y fui responsable del módulo PRELAFT, con consultas de alto volumen en MySQL y PostgreSQL.',
-          result: 'Alto impacto en la prevención de riesgos financieros para una base de 10.000 usuarios.',
-          stack: ['PHP', 'Slim', 'Backbone.js', 'MySQL', 'PostgreSQL'],
+            'Desarrollé y optimicé secciones clave de la plataforma, secciones del informe comercial con web scraping de fuentes públicas, y fui responsable del módulo PLA/FT, con consultas de alto volumen en MySQL y PostgreSQL.',
+          result: 'Plataforma usada por más de 10.000 usuarios para la prevención de riesgos financieros.',
+          stack: ['PHP', 'Laravel', 'Slim', 'Backbone.js', 'Web Scraping', 'MySQL', 'PostgreSQL'],
         },
       ],
     },
     experience: {
       title: 'Experiencia',
       present: 'Presente',
+      tools: 'Herramientas',
       items: [
         {
           role: 'Desarrollador Full Stack',
-          company: 'Estudio jurídico',
+          company: 'JEX',
           place: 'Remoto',
-          period: ['2025', null],
+          period: ['Jul 2025', null],
           points: [
-            'Diseño y desarrollo completo de un sistema web para estudios jurídicos.',
-            'Laravel con Jobs/Queues, React, API REST y PostgreSQL.',
-            'Docker, Nginx y pipelines de CI/CD.',
-            'Desarrollo asistido por IA (Claude, Claude Code) para código, tests y documentación.',
+            'Desarrollo end-to-end de la plataforma de gestión de expedientes judiciales.',
+            'Servicios backend con Node.js, NestJS y Laravel; APIs REST con autenticación y arquitectura modular.',
+            'Procesamiento asíncrono de expedientes con Jobs/Queues.',
+            'Frontend con React, TypeScript y Material UI: formularios dinámicos, datatables y estado complejo.',
+            'Diseño y optimización de bases de datos PostgreSQL.',
+            'Administración del servidor de producción Linux/Nginx, almacenamiento, backups y monitoreo.',
+            'Docker y pipelines de CI/CD que automatizan build, testing y despliegues.',
           ],
+          tools: ['NestJS', 'Node.js', 'JavaScript', 'TypeScript', 'PHP', 'Laravel', 'React.js', 'Material UI', 'API REST', 'Jobs/Queues', 'Sanctum', 'PostgreSQL', 'Docker', 'Linux', 'Nginx', 'CI/CD', 'Git'],
         },
         {
           role: 'Desarrollador Full Stack',
           company: 'Informar Argentina S.A.',
           place: 'Córdoba, Argentina',
-          period: ['2022', '2026'],
+          period: ['Nov 2022', 'Nov 2026'],
           points: [
-            'Desarrollé y optimicé secciones clave de informes crediticios para 10.000 usuarios.',
-            'PHP con Slim y Backbone.js; interfaces responsive con Bootstrap 5.',
-            'Responsable del módulo de prevención de lavado de dinero.',
-            'Reportes de alto volumen en MySQL y PostgreSQL.',
+            'Desarrollé y optimicé secciones clave de la plataforma de informes crediticios (10.000+ usuarios).',
+            'Secciones del informe comercial con web scraping de fuentes públicas.',
+            'Diseñé y desarrollé Veridias, una app de validación de identidad: prueba de vida y OCR de DNI con AWS.',
+            'Responsable del módulo de informes de prevención de lavado de activos (PLA/FT).',
+            'Optimicé consultas en MySQL y PostgreSQL para reportes de alto volumen.',
+            'Escribí código limpio, mantenible y eficiente.',
           ],
+          tools: ['PHP', 'Laravel', 'Slim', 'JavaScript', 'React.js', 'Backbone.js', 'HTML', 'CSS', 'Bootstrap', 'API REST', 'AWS', 'OCR', 'Web Scraping', 'MySQL', 'PostgreSQL', 'Git'],
         },
         {
-          role: 'Desarrollador Full Stack & Project Manager',
+          role: 'Desarrollador Full Stack',
           company: 'Sysprim',
-          place: 'Venezuela',
-          period: ['2019', '2022'],
+          place: 'Barquisimeto, Venezuela',
+          period: ['Dic 2019', 'Sep 2022'],
           points: [
-            'Lideré desde cero un sistema de cobro de impuestos municipales (+40.000 usuarios).',
-            'Frontend y backend con React y Laravel.',
-            'Integración de pasarelas de pago bancarias (Mercantil, Banesco, BDV, BOD).',
-            'Gestión de proyectos y atención al cliente.',
+            'Lideré desde cero un sistema de recaudación municipal usado por 40.000+ usuarios.',
+            'Diseñé una arquitectura escalable para múltiples municipios, con Laravel y React.',
+            'Integré pasarelas de pago de 4 bancos (Mercantil, Banesco, BDV, BOD).',
+            'Coordiné al equipo de desarrollo, planifiqué entregas y acompañé a los clientes en la implementación.',
           ],
+          tools: ['PHP', 'Laravel', 'JavaScript', 'React.js', 'HTML', 'CSS', 'API REST', 'MySQL', 'Pasarelas de pago', 'Arquitectura de software', 'Scrum', 'Git'],
         },
       ],
       education: {
         title: 'Educación',
         items: [
-          { name: 'Ingeniería en Informática', place: 'UPTAEB · Venezuela', period: '2016 – 2021' },
-          { name: 'Formación continua', place: 'Platzi / Udemy — Laravel, React, AWS, arquitectura', period: '2021 – Presente' },
+          { name: 'Ingeniería en Informática', place: 'Universidad Politécnica Territorial Andrés Eloy Blanco (UPTAEB) · Venezuela', period: '2016 – 2021' },
+          { name: 'Formación continua', place: 'Platzi / Udemy — Laravel, React, TypeScript, AWS, Node.js, NestJS, arquitectura de software', period: '2021 – Presente' },
         ],
       },
     },
@@ -196,9 +231,9 @@ export const t = {
 
   en: {
     meta: {
-      title: 'Angel Serrano — Full Stack Developer (PHP · Laravel · React)',
+      title: 'Angel Serrano — Full Stack Developer (Node.js · NestJS · Laravel · React)',
       description:
-        'Full Stack Developer with 7 years of experience in PHP, Laravel, React and Next.js. Open to new projects and remote positions.',
+        'Full Stack Developer with 7 years of experience in Node.js, NestJS, Laravel, React and TypeScript. Córdoba, Argentina. Open to new projects and remote positions.',
     },
     nav: { about: 'About', projects: 'Projects', experience: 'Experience', skills: 'Skills', contact: 'Contact' },
     hero: {
@@ -206,7 +241,7 @@ export const t = {
       hello: "Hi, I'm",
       role: 'Full Stack Developer',
       tagline:
-        'I build robust, scalable web products with PHP (Laravel) and JavaScript (React / Next.js). 7 years shipping systems to production, from payment gateways to background processing.',
+        'I build software that truly serves the people who use it, with Node.js, NestJS, Laravel, React and TypeScript. 7 years shipping systems to production: legal case management, AI-powered identity verification, credit reports and payment gateways.',
       cta1: 'Download CV',
       cta2: 'Get in touch',
       location: 'Córdoba, Argentina · Remote',
@@ -219,10 +254,13 @@ export const t = {
     about: {
       title: 'About me',
       body: [
-        "I'm a Computer Engineer and Full Stack Developer. I specialize in PHP (Laravel) and JavaScript (React.js / Next.js), with strong experience in relational databases like MySQL and PostgreSQL.",
-        'I follow good practices such as Clean Code, OOP and agile methodologies (Scrum). I use Docker and CI/CD pipelines so every change reaches production safely.',
-        'I use generative AI tools like Claude and Claude Code every day to speed up development, debugging and documentation without compromising quality.',
+        "I'm a Computer Engineer and I've been a Full Stack Developer for 7 years. I enjoy building software that truly serves the people who use it.",
+        "Before writing code, I like to deeply understand what the client needs, even what they didn't say: I define the architecture, anticipate failures and think about how the system will grow.",
+        'I am proactive and get things done effectively, but calmly, with clear routines and agile methodologies. I use Docker, CI/CD and AI tools like Claude and Claude Code so every change reaches production quickly and safely.',
       ],
+      interestsTitle: "What I'm looking for",
+      interests:
+        'I want to join a team with good communication, where ideas are shared and everyone grows, both individually and as a group. I want to keep growing in Node.js, NestJS and integrating AI into real-world applications.',
     },
     projects: {
       title: 'Featured projects',
@@ -232,88 +270,107 @@ export const t = {
       result: 'Outcome',
       items: [
         {
-          name: 'JEX — Legal Case Management System',
-          context: 'Law firm · Remote',
+          name: 'JEX — Legal Case Management Platform',
+          context: 'JEX · 2025 – Present',
           images: [
             { src: '/projects/jex-modulos.jpg', alt: 'JEX modules dashboard: case files, updates, attachments, court accounts, settlements and more', w: 1800, h: 972 },
             { src: '/projects/jex-login.jpg', alt: 'JEX login screen', w: 1800, h: 968 },
           ],
           problem: 'Law firms were managing case files and legal processes manually and in scattered places.',
           solution:
-            'Web system with modules for case files, updates, notification notices, court accounts, settlements, payment orders and electronic titles. Laravel backend with Jobs/Queues to process case files per lawyer in the background, React frontend with dynamic forms and data tables, and a REST API on PostgreSQL.',
+            'End-to-end development: backend services with Node.js, NestJS and Laravel, REST APIs with authentication and a modular architecture, and asynchronous case file processing with Jobs/Queues. Frontend with React, TypeScript and Material UI (dynamic forms, data tables and complex state) on PostgreSQL.',
           result:
-            'Deployed with Docker on Linux/Nginx, with CI/CD that automates build, tests and deployment on every change.',
-          stack: ['Laravel', 'React', 'PostgreSQL', 'Docker', 'Nginx', 'CI/CD'],
+            'Running in production on a Linux/Nginx server I manage, with monitoring, backups and Docker-based CI/CD pipelines that automate build, testing and deployment.',
+          stack: ['NestJS', 'Node.js', 'Laravel', 'React', 'TypeScript', 'PostgreSQL', 'Docker', 'CI/CD'],
+        },
+        {
+          name: 'Veridias — Identity Verification',
+          context: 'Informar Argentina S.A.',
+          images: [],
+          problem: 'Companies needed to verify people’s identity remotely, quickly and reliably, without manual processes.',
+          solution:
+            'I designed and built the app: liveness detection and ID document OCR with AWS, automatic comparison of national ID data, and email notifications.',
+          result: 'End-to-end automated identity verification, from document capture to result notification.',
+          stack: ['AWS', 'OCR', 'PHP', 'React', 'REST API'],
         },
         {
           name: 'Municipal Tax Collection System',
-          context: 'Sysprim · Venezuela',
+          context: 'Sysprim · Barquisimeto, Venezuela',
           images: [],
           problem:
             'Municipalities needed to collect taxes digitally, with online payments through the main banks in the country.',
           solution:
-            'I led the development from scratch with Laravel and React, integrating payment gateways from Mercantil, Banesco, BDV and BOD.',
+            'I led the development from scratch with Laravel and React, with a scalable architecture for multiple municipalities and payment gateways from Mercantil, Banesco, BDV and BOD.',
           result: 'Used by more than 6 government agencies and over 40,000 users.',
           stack: ['Laravel', 'React', 'MySQL', 'Payment gateways'],
         },
         {
-          name: 'Credit Reporting & AML (PRELAFT) System',
+          name: 'Credit Reports & AML/CFT',
           context: 'Informar Argentina S.A.',
           images: [],
-          problem: 'Companies needed reliable credit reports and tools to detect and prevent money laundering and terrorist financing (PRELAFT).',
+          problem: 'Companies needed reliable credit and business reports, and tools to prevent money laundering and terrorist financing (AML/CFT).',
           solution:
-            'I built and optimized key sections of the credit reports and owned the PRELAFT module, with high-volume queries on MySQL and PostgreSQL.',
-          result: 'High impact on financial risk prevention for a base of 10,000 users.',
-          stack: ['PHP', 'Slim', 'Backbone.js', 'MySQL', 'PostgreSQL'],
+            'I built and optimized key sections of the platform and business-report sections using web scraping of public sources, and owned the AML/CFT module, with high-volume queries on MySQL and PostgreSQL.',
+          result: 'Platform used by more than 10,000 users for financial risk prevention.',
+          stack: ['PHP', 'Laravel', 'Slim', 'Backbone.js', 'Web Scraping', 'MySQL', 'PostgreSQL'],
         },
       ],
     },
     experience: {
       title: 'Experience',
       present: 'Present',
+      tools: 'Tools',
       items: [
         {
           role: 'Full Stack Developer',
-          company: 'Law firm',
+          company: 'JEX',
           place: 'Remote',
-          period: ['2025', null],
+          period: ['Jul 2025', null],
           points: [
-            'End-to-end design and development of a web system for law firms.',
-            'Laravel with Jobs/Queues, React, REST API and PostgreSQL.',
-            'Docker, Nginx and CI/CD pipelines.',
-            'AI-assisted development (Claude, Claude Code) for code, tests and documentation.',
+            'End-to-end development of the legal case management platform.',
+            'Backend services with Node.js, NestJS and Laravel; REST APIs with authentication and a modular architecture.',
+            'Asynchronous case file processing with Jobs/Queues.',
+            'Frontend with React, TypeScript and Material UI: dynamic forms, data tables and complex state.',
+            'PostgreSQL database design and optimization.',
+            'Management of the Linux/Nginx production server, storage, backups and monitoring.',
+            'Docker and CI/CD pipelines that automate build, testing and deployment.',
           ],
+          tools: ['NestJS', 'Node.js', 'JavaScript', 'TypeScript', 'PHP', 'Laravel', 'React.js', 'Material UI', 'REST API', 'Jobs/Queues', 'Sanctum', 'PostgreSQL', 'Docker', 'Linux', 'Nginx', 'CI/CD', 'Git'],
         },
         {
           role: 'Full Stack Developer',
           company: 'Informar Argentina S.A.',
           place: 'Córdoba, Argentina',
-          period: ['2022', '2026'],
+          period: ['Nov 2022', 'Nov 2026'],
           points: [
-            'Built and optimized key sections of credit reports for 10,000 users.',
-            'PHP with Slim and Backbone.js; responsive UIs with Bootstrap 5.',
-            'Owner of the anti-money laundering module.',
-            'High-volume reporting on MySQL and PostgreSQL.',
+            'Built and optimized key sections of the credit reporting platform (10,000+ users).',
+            'Business-report sections using web scraping of public sources.',
+            'Designed and built Veridias, an identity verification app: liveness detection and ID OCR with AWS.',
+            'Owner of the anti-money laundering (AML/CFT) reports module.',
+            'Optimized MySQL and PostgreSQL queries for high-volume reporting.',
+            'Wrote clean, maintainable and efficient code.',
           ],
+          tools: ['PHP', 'Laravel', 'Slim', 'JavaScript', 'React.js', 'Backbone.js', 'HTML', 'CSS', 'Bootstrap', 'REST API', 'AWS', 'OCR', 'Web Scraping', 'MySQL', 'PostgreSQL', 'Git'],
         },
         {
-          role: 'Full Stack Developer & Project Manager',
+          role: 'Full Stack Developer',
           company: 'Sysprim',
-          place: 'Venezuela',
-          period: ['2019', '2022'],
+          place: 'Barquisimeto, Venezuela',
+          period: ['Dec 2019', 'Sep 2022'],
           points: [
-            'Led a municipal tax collection system from scratch (40,000+ users).',
-            'Frontend and backend with React and Laravel.',
-            'Integrated bank payment gateways (Mercantil, Banesco, BDV, BOD).',
-            'Project management and client support.',
+            'Led a municipal tax collection system from scratch, used by 40,000+ users.',
+            'Designed a scalable architecture for multiple municipalities, with Laravel and React.',
+            'Integrated payment gateways from 4 banks (Mercantil, Banesco, BDV, BOD).',
+            'Coordinated the development team, planned releases and supported clients during rollout.',
           ],
+          tools: ['PHP', 'Laravel', 'JavaScript', 'React.js', 'HTML', 'CSS', 'REST API', 'MySQL', 'Payment gateways', 'Software architecture', 'Scrum', 'Git'],
         },
       ],
       education: {
         title: 'Education',
         items: [
-          { name: 'Computer Engineering', place: 'UPTAEB · Venezuela', period: '2016 – 2021' },
-          { name: 'Continuous learning', place: 'Platzi / Udemy — Laravel, React, AWS, architecture', period: '2021 – Present' },
+          { name: 'Computer Engineering', place: 'Universidad Politécnica Territorial Andrés Eloy Blanco (UPTAEB) · Venezuela', period: '2016 – 2021' },
+          { name: 'Continuous learning', place: 'Platzi / Udemy — Laravel, React, TypeScript, AWS, Node.js, NestJS, software architecture', period: '2021 – Present' },
         ],
       },
     },
